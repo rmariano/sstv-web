@@ -1,0 +1,19 @@
+{
+  "name": "sstv-web-decoder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "100% client-side browser SSTV image decoder supporting audio uploads and live microphone capture, built for GitHub Pages.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vite": "^6.2.0",
+    "vitest": "^3.0.5"
+  }
+}
